@@ -2,6 +2,8 @@
 
 TypeScript and Python clients for the RightNow decision model API.
 
+**This SDK gets no more updates.**
+
 1M is not available.
 
 The API has no tool calling: its request schema is strict and rejects tool-calling fields. With a key from the API keys page (it starts with `rp_`), the SDK refuses those fields before any request. The SDK provides "RightNow as a tool" for other models through the function-tool helpers and the MCP server adapter (the server ships in the TypeScript package).
